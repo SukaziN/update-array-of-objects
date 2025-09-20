@@ -1,0 +1,22 @@
+li:hover {
+  color: rgba(0, 0, 0, 0.818);
+  cursor: pointer;
+}
+input {
+  padding: 10px;
+  margin-right: 5px;
+  border: 1px solid grey;
+  border-radius: 5px;
+}
+button {
+  padding: 10px;
+  background: navy;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 2px 4px 10px rgba(137, 43, 226, 0.4);
+}
+button:hover {
+  cursor: pointer;
+  background: blue;
+}
